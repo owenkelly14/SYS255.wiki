@@ -16,5 +16,13 @@ after setting up the user, we add it to the administrators group using the comma
 
 IMPORTANT NOTE!!!!: THE NAME FOR THE AD01 IS ad01-owenkelly NOT ad01-owen.kelly
 
+# Monitor system resources (CPU, memory, processes)
+top
+
+# Show sizes of files and folders in current directory (human-readable)
+du -sh *
+
+# Secure a sensitive file (read/write only for the owner)
+chmod 600 filename
 
 
