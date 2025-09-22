@@ -9,4 +9,3 @@
 
 Reference >> https://www.ionos.com/help/server-cloud-infrastructure/getting-started/important-security-information-for-your-server/deactivating-the-ssh-root-login/
 
-You can determine the root user’s identification (UID) and group ID (GID) by using the cat command and examining the /etc/passwd file amd doing a grep search for root. This file contains user information.
