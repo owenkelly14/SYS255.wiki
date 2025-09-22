@@ -1,6 +1,6 @@
 # Trouble shooting
 <img width="577" height="125" alt="image" src="https://github.com/user-attachments/assets/2ab5c6e1-a6b5-46c3-a003-e4a287a1e6af" />
-The first issue I ran into in the lab is shown above
+The first issue I ran into in the lab is shown above.
 
 
 
