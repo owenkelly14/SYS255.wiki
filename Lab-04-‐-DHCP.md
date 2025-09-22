@@ -54,27 +54,6 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 | 15     | Domain Name       | Default domain name to search (e.g., `local`)    |
 | 81     | Client FQDN       | Client name for updating DNS records dynamically |
 
----
 
-##  DHCP + DNS in Real Networks
 
-- In some networks, **DHCP and DNS work together**.
-- DHCP can **auto-update DNS records** when a client joins the network.
-- This is called **Dynamic DNS (DDNS)**.
-- Allows clients to be reachable by name (e.g., `laptop123.company.local`).
-
----
-
-##  Wireshark View
-
-You’ll typically see this flow:
-
-1. **DHCP DORA Process** (4 steps)
-2. **DNS Request** (usually on UDP port 53)
-
----
-
-##  Summary
-
-- DHCP uses the **DORA process**
 
