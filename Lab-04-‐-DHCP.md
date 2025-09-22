@@ -13,7 +13,19 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 
 
 
-# Extra reasearch
+# Extra research
 
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Step | DHCP Message | Purpose
+-- | -- | --
+D | Discover | The client says: “Is there any DHCP server out there?”
+O | Offer | The server replies: “I can give you this IP address.”
+R | Request | The client says: “Yes please, I want that IP address.”
+A | Acknowledge | The server confirms: “Okay, that IP is yours.”
 
+</body></html><!--EndFragment-->
+</body>
+</html>
