@@ -38,12 +38,12 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 > Protocol: UDP  
 > Ports: 67 (server), 68 (client)
 
----
+
 
 ##  DHCP + DNS: How They Work Together
 
 - **DHCP assigns IP addresses**.
-- **DNS translates names (like google.com) to IP addresses**.
+- **DNS translates names to IP addresses**.
 - DHCP gives clients the address of the DNS server using **Option 6**.
 
 ###  DHCP Options Related to DNS
@@ -51,7 +51,7 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 | Option | Name              | Description                                       |
 |--------|-------------------|---------------------------------------------------|
 | 6      | Domain Name Server| Tells the client which DNS server to use         |
-| 15     | Domain Name       | Default domain name to search (e.g., `local`)    |
+| 15     | Domain Name       | Default domain name to search     |
 | 81     | Client FQDN       | Client name for updating DNS records dynamically |
 
 
