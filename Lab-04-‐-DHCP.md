@@ -15,10 +15,7 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 
 # Extra research
 
-
-# DHCP, DORA, and DNS — Simple Overview
-
-##  DORA Process (DHCP Steps)
+##  DORA Process 
 
 **DORA** stands for:
 
