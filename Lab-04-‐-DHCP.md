@@ -17,7 +17,6 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 
 ##  DORA Process 
 
-**DORA** stands for:
 
 | Step | Message        | Meaning                                     |
 |------|----------------|---------------------------------------------|
