@@ -16,16 +16,65 @@ TO EXIT AND SAVE: escape to go back to normal mode > :wq
 # Extra research
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Step | DHCP Message | Purpose
--- | -- | --
-D | Discover | The client says: “Is there any DHCP server out there?”
-O | Offer | The server replies: “I can give you this IP address.”
-R | Request | The client says: “Yes please, I want that IP address.”
-A | Acknowledge | The server confirms: “Okay, that IP is yours.”
+# DHCP, DORA, and DNS — Simple Overview
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+##  DORA Process (DHCP Steps)
+
+**DORA** stands for:
+
+| Step | Message        | Meaning                                     |
+|------|----------------|---------------------------------------------|
+| D    | **Discover**   | Client: "Any DHCP servers out there?"       |
+| O    | **Offer**      | Server: "Here’s an IP address for you."     |
+| R    | **Request**    | Client: "I’ll take that IP, please!"        |
+| A    | **Acknowledge**| Server: "It’s yours, go ahead and use it."  |
+
+**In Wireshark**, you'll see:
+1. `DHCP Discover` (from client → broadcast)
+2. `DHCP Offer` (from server → client)
+3. `DHCP Request` (from client → server)
+4. `DHCP ACK` (from server → client)
+
+> Protocol: UDP  
+> Ports: 67 (server), 68 (client)
+
+---
+
+##  DHCP + DNS: How They Work Together
+
+- **DHCP assigns IP addresses**.
+- **DNS translates names (like google.com) to IP addresses**.
+- DHCP gives clients the address of the DNS server using **Option 6**.
+
+###  DHCP Options Related to DNS
+
+| Option | Name              | Description                                       |
+|--------|-------------------|---------------------------------------------------|
+| 6      | Domain Name Server| Tells the client which DNS server to use         |
+| 15     | Domain Name       | Default domain name to search (e.g., `local`)    |
+| 81     | Client FQDN       | Client name for updating DNS records dynamically |
+
+---
+
+##  DHCP + DNS in Real Networks
+
+- In some networks, **DHCP and DNS work together**.
+- DHCP can **auto-update DNS records** when a client joins the network.
+- This is called **Dynamic DNS (DDNS)**.
+- Allows clients to be reachable by name (e.g., `laptop123.company.local`).
+
+---
+
+##  Wireshark View
+
+You’ll typically see this flow:
+
+1. **DHCP DORA Process** (4 steps)
+2. **DNS Request** (usually on UDP port 53)
+
+---
+
+##  Summary
+
+- DHCP uses the **DORA process**
+
