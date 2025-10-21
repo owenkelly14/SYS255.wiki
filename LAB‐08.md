@@ -71,6 +71,3 @@ Success
 - SSH login as domain user confirmed
 - id, whoami, and pwd returned expected results
 - web01-owen appeared in Active Directory under Computers
-
----
-
